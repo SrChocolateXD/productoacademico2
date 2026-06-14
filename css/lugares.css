@@ -1,0 +1,18 @@
+section img[usemap]{
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+
+svg{
+    display: block;
+    margin: 20px auto;
+
+    transition: 0.5s;
+}
+
+svg:hover{
+    transform: scale(1.1);
+}

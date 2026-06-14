@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/lugares.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <title>Lugares Turisticos</title>
+</head>
+<body>
+    <header>
+        <h1>Lugares Turisticos</h1>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="lugares.html">Lugares</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    
+    <section>
+
+        <h2>Mapa Interactivo</h2>
+
+        <img src="imagenes/machupicchu.jpg" usemap="#mapacusco" alt="Mapa Turistico">
+        <map name="mapacusco">
+            <area shape="circle" coords="400,180,70" href="https://es.wikipedia.org/wiki/Machu_Picchu" alt="machu-picchu">
+
+            <area shape="circle" coords="400,580,70" href="https://es.wikipedia.org/wiki/Sacsayhuamán" alt="Sacsayhuamán">
+        </map>
+    </section>
+    <section>
+
+        <h2>SVG Personalizado</h2>
+
+        <svg width="300" height="200">
+
+            <polygon points="50,150 150,50 250,150"
+            fill="green"/>
+
+            <rect x="120" y="120"
+            width="50"
+            height="50"
+            fill="brown"/>
+
+        </svg>
+    </section>
+    
+    <footer>
+      <p>&copy; 2026 Jhoel Puma Huaman</p>
+    </footer>
+</body>
+</html>

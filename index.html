@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="descripcion" content="Turismo Cusco">
+    <meta name="palabrasClave" content="Cusco, Turismo, Peru">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>PA2</title>
+</head>
+<body>
+    
+    <header>
+        <h1>Turismo en Cusco</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="lugares.html">Lugares</a>
+            <a href="contacto.html">contacto</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Bienvenidos a Cusco</h2>
+
+        <figure>
+            <img src="imagenes/cusco.jpg" alt="Cuidad del cusco">
+            <figcaption>Vista panoramica del cusco</figcaption>
+        </figure>
+
+        <picture>
+            <source media="(max-width: 600px)"
+                    srcset="imagenes/responsive-pequeña.jpg">
+
+            <source media="(max-width: 601px)"
+                    srcset="imagenes/responsive-largo.jpg">
+
+            <img src="imagenes/responsive-largo.jpg" alt="imagen adaptable">
+        </picture>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Jhoel Puma Huaman</p>
+    </footer>
+    
+</body>
+</html>
